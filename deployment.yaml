@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: app
+  template:
+    metadata:
+      labels:
+        app: app
+    spec:
+      containers:
+        - name: app
+          image: 495866908020.dkr.ecr.ap-southeast-2.amazonaws.com/app:14aca489bccaad9e736d80ffe52565e282e960bc
+          ports:
+            - containerPort: 2008
