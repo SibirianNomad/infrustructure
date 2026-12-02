@@ -12,6 +12,8 @@ spec:
       labels:
         app: app
     spec:
+      imagePullSecrets:
+        - name: ecr
       containers:
         - name: app
           image: 495866908020.dkr.ecr.ap-southeast-2.amazonaws.com/app:84595840e979a5e526ece306d36af2d2b8834c35
