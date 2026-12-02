@@ -16,6 +16,6 @@ spec:
         - name: ecr
       containers:
         - name: app
-          image: 495866908020.dkr.ecr.ap-southeast-2.amazonaws.com/app:84595840e979a5e526ece306d36af2d2b8834c35
+          image: 495866908020.dkr.ecr.ap-southeast-2.amazonaws.com/app:80c5fc16321265aa33053a5b18e45dc7ee232e9e
           ports:
             - containerPort: 2008
